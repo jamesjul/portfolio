@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>James Julus — Front-end Developer</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&family=Karla:wght@400;700&display=swap" rel="stylesheet">
+    <meta name="description" content="Professional portfolio showcasing projects, skills and contact information." />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+  <a class="logo" href="#">James Julus</a>
+        <button class="nav-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+        <nav class="site-nav" id="site-nav">
+          <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero reveal">
+        <div class="container hero-inner">
+          <h1>Hi, I'm <span class="highlight">James Julus</span></h1>
+          <p class="lead">I'm a front-end web developer with strong skills in HTML, CSS and JavaScript. I build accessible, responsive interfaces and focus on performance and usability.</p>
+          <p>
+            <a class="btn" href="#projects">See my work</a>
+            <a class="btn btn-secondary" href="#contact">Get in touch</a>
+          </p>
+        </div>
+      </section>
+
+  <section id="about" class="section container about reveal">
+        <h2>About me</h2>
+        <div class="about-grid">
+          <div>
+            <p>Hello — I'm a front-end web developer specializing in building clean, responsive, and accessible user interfaces. My core skills are HTML, CSS and JavaScript; I'm also familiar with responsive design patterns, CSS Grid & Flexbox, accessibility best practices (WCAG), version control with Git, basic Node.js tooling, and performance optimization techniques. I enjoy turning ideas into polished, production-ready websites.</p>
+            <p>Location: Your City — Email: <a href="mailto:jamesimbarashejulius@gmail.com">jamesimbarashejulius@gmail.com</a> — Phone: <a href="tel:0781968103">0781968103</a></p>
+          </div>
+          <div class="profile-card">
+            <div class="avatar" aria-hidden="true"></div>
+            <p><strong>Available for freelance & full-time work.</strong></p>
+          </div>
+        </div>
+      </section>
+
+  <section id="projects" class="section container projects reveal">
+        <h2>Selected projects</h2>
+        <div class="cards">
+          <article class="card">
+            <h3>Project One</h3>
+            <p>Brief description of the project, tech used and impact.</p>
+            <p class="card-links"><a href="#">Live</a> · <a href="#">Code</a></p>
+          </article>
+
+          <article class="card">
+            <h3>Project Two</h3>
+            <p>Brief description of the project, tech used and impact.</p>
+            <p class="card-links"><a href="#">Live</a> · <a href="#">Code</a></p>
+          </article>
+
+          <article class="card">
+            <h3>Project Three</h3>
+            <p>Brief description of the project, tech used and impact.</p>
+            <p class="card-links"><a href="#">Live</a> · <a href="#">Code</a></p>
+          </article>
+        </div>
+      </section>
+
+  <section id="skills" class="section container skills reveal">
+        <h2>Skills</h2>
+        <ul class="skill-list">
+          <li>HTML5 & Semantic Markup</li>
+          <li>CSS3 — Flexbox & Grid</li>
+          <li>Modern JavaScript (ES6+)</li>
+          <li>Responsive & Mobile-first Design</li>
+          <li>Accessibility (WCAG) & ARIA</li>
+          <li>Version Control (Git & GitHub)</li>
+          <li>Build Tools (npm, bundlers) & Basic Node.js</li>
+          <li>Performance Optimization & Web Vitals</li>
+          <li>Cross-browser Testing & Debugging</li>
+        </ul>
+      </section>
+
+  <section id="contact" class="section container contact reveal">
+        <h2>Contact</h2>
+        <p>If you'd like to hire me or collaborate, send a message:</p>
+        <!-- Using FormSubmit (no backend). The form will POST to your email address. See README.md for notes. -->
+        <form id="contact-form" class="contact-form" action="https://formsubmit.co/jamesimbarashejulius@gmail.com" method="POST" target="_blank">
+          <!-- Disable FormSubmit captcha (optional). You will need to confirm the email the first time. -->
+          <input type="hidden" name="_captcha" value="false">
+          <input type="hidden" name="_subject" value="New portfolio message">
+          <label>
+            <span>Name</span>
+            <input type="text" name="name" id="name" required />
+          </label>
+          <label>
+            <span>Email</span>
+            <input type="email" name="email" id="email" required />
+          </label>
+          <label>
+            <span>Phone (optional)</span>
+            <input type="tel" name="phone" id="phone" placeholder="0781968103" />
+          </label>
+          <label>
+            <span>Message</span>
+            <textarea name="message" id="message" rows="5" required></textarea>
+          </label>
+          <p>
+            <button class="btn" id="submit-btn" type="submit">Send message</button>
+            <button class="btn btn-secondary" id="whatsapp-btn" type="button">Send via WhatsApp</button>
+          </p>
+          <p id="form-status" class="form-status" aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+        <p>© <span id="year"></span> James Julus — Built with HTML • CSS • JavaScript</p>
+      </div>
+    </footer>
+
+    <script src="js/script.js" defer></script>
+  </body>
+</html>
